@@ -192,6 +192,7 @@ def main():
 
     year, month, day, hour = nz_now()
     print("NZ time: {}-{:02d}-{:02d} {:02d}:xx".format(year, month, day, hour))
+    notify("Powershop — started", "Script running at {}-{:02d}-{:02d} {:02d}:xx NZ".format(year, month, day, hour))
 
     try:
         token = powershop.get_id_token()
